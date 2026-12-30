@@ -1,4 +1,5 @@
 **Change log**
+
 12/30/2026:
 1. I made a mistake when copying the GARCH(1,1) stitch-residuals by hand. The correct numbers are now in the results log (table generated directly from the fit objects).
 
