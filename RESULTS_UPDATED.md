@@ -1,4 +1,6 @@
 **Change log**
+12/30/2026:
+1. I made a mistake when copying the GARCH(1,1) stitch-residuals by hand. The correct numbers are now in the results log (table generated directly from the fit objects).
 
 12/16/2026:
 1. I forgot to include the Ljung-Box results. These were analyzed with the rest of the tests in the pre-registration, but didn't make it in to RESULTS.md.
@@ -46,14 +48,25 @@ Updated results, 12/16/2026:
 
 **GARCH(1,1)**
 
-|                                 | omega  | omega_err | alpha  | alpha_err | beta   | beta_err |
-| ------------------------------- | ------ | --------- | ------ | --------- | ------ | -------- |
-| GLD, full universe returns      | 0.0156 | 6.144e-3  | 0.0599 | 1.419e-2  | 0.9285 | 1.689e-2 |
-| IAU, full universe returns      | 0.0155 | 6.105e-3  | 0.0604 | 1.438e-2  | 0.9281 | 1.699e-2 |
-| GLD, full universe residuals    | 0.0133 | 5.359e-3  | 0.0870 | 2.180e-2  | 0.9031 | 2.340e-2 |
-| IAU, full universe residuals    | 0.0129 | 5.287e-3  | 0.0846 | 2.161e-2  | 0.9057 | 2.327e-2 |
-| GLD, combined regimes residuals | 0.0237 | 9.665e-3  | 0.0925 | 2.104e-2  | 0.8903 | 2.583e-2 |
-| IAU, combined regimes residuals | 0.0244 | 1.009e-2  | 0.0915 | 2.158e-2  | 0.8906 | 2.669e-2 |
+12/30/2026: I made a mistake when manually copying values from the GARCH(1,1) to the results table. The updated table was generated directly from the fit objects. The formatting of the table is also updated to be easier to read, and also includes the mu parameter for completeness (this is not used in my analysis).
+
+| Fit                              | mu                  | omega              | alpha[1]           | beta[1]            |
+| -------------------------------- | ------------------- | ------------------ | ------------------ | ------------------ |
+| GLD, full universe returns       | (2.75 +/- 1.40)e-2  | (1.56 +/- 0.61)e-2 | (5.99 +/- 1.42)e-2 | (9.28 +/- 0.17)e-1 |
+| IAU, full universe returns       | (2.84 +/- 1.40)e-2  | (1.55 +/- 0.61)e-2 | (6.04 +/- 1.44)e-2 | (9.28 +/- 0.17)e-1 |
+| GLD, full universe residuals     | (-1.65 +/- 1.15)e-2 | (1.33 +/- 0.54)e-2 | (8.70 +/- 2.18)e-2 | (9.03 +/- 0.23)e-1 |
+| IAU, full universe residuals     | (-1.58 +/- 1.15)e-2 | (1.29 +/- 0.53)e-2 | (8.46 +/- 2.16)e-2 | (9.06 +/- 0.23)e-1 |
+| GLD, combined regimes residuals  | (-1.51 +/- 1.14)e-2 | (1.14 +/- 0.53)e-2 | (7.80 +/- 2.20)e-2 | (9.13 +/- 0.24)e-1 |
+| IAU, combined regimes residuals  | (-1.42 +/- 1.14)e-2 | (1.12 +/- 0.52)e-2 | (7.70 +/- 2.20)e-2 | (9.14 +/- 0.24)e-1 |
+
+|                                     | ~~omega~~  | ~~omega_err~~ | ~~alpha~~  | ~~alpha_err~~ | ~~beta~~   | ~~beta_err~~ |
+| ----------------------------------- | ---------- | ------------- | ---------- | ------------- | ---------- | ------------ |
+| ~~GLD, full universe returns~~      | ~~0.0156~~ | ~~6.144e-3~~  | ~~0.0599~~ | ~~1.419e-2~~  | ~~0.9285~~ | ~~1.689e-2~~ |
+| ~~IAU, full universe returns~~      | ~~0.0155~~ | ~~6.105e-3~~  | ~~0.0604~~ | ~~1.438e-2~~  | ~~0.9281~~ | ~~1.699e-2~~ |
+| ~~GLD, full universe residuals~~    | ~~0.0133~~ | ~~5.359e-3~~  | ~~0.0870~~ | ~~2.180e-2~~  | ~~0.9031~~ | ~~2.340e-2~~ |
+| ~~IAU, full universe residuals~~    | ~~0.0129~~ | ~~5.287e-3~~  | ~~0.0846~~ | ~~2.161e-2~~  | ~~0.9057~~ | ~~2.327e-2~~ |
+| ~~GLD, combined regimes residuals~~ | ~~0.0237~~ | ~~9.665e-3~~  | ~~0.0925~~ | ~~2.104e-2~~  | ~~0.8903~~ | ~~2.583e-2~~ |
+| ~~IAU, combined regimes residuals~~ | ~~0.0244~~ | ~~1.009e-2~~  | ~~0.0915~~ | ~~2.158e-2~~  | ~~0.8906~~ | ~~2.669e-2~~ |
 
 **Ljung-Box**
 
