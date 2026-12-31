@@ -232,8 +232,8 @@ I conducted the Wald test on the data from the four subperiods. I find that the 
 
 | | W | p-value | alpha | decision |
 | --- | --- | --- | --- | --- |
-| GLD, OLS | 166.0 | 8.9e-21 | 0.05 | reject null |
-| IAU, OLS | 165.2 | 1.3e-20 | 0.05 | reject null |
+| GLD, OLS | 166.0 | 9.0e-21 | 0.05 | reject null |
+| IAU, OLS | 165.1 | 1.3e-20 | 0.05 | reject null |
 
 Table 5: Results of the Wald test on `GLD` and `IAU`.
 
