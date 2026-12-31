@@ -24,11 +24,13 @@
 
 **Wald** 
 
+Updated results, 12/31/2026:
 |          | W     | p-value | alpha | decision    |
 | -------- | ----- | ------- | ----- | ----------- |
 | GLD, OLS | 166.0 | 9.0e-21 | 0.05  | reject null |
 | IAU, OLS | 165.1 | 1.3e-20 | 0.05  | reject null |
 
+Old values; minor change on running final version of analysis notebook.
 |              | ~~W~~     | ~~p-value~~ | ~~alpha~~ | ~~decision~~    |
 | ------------ | --------- | ----------- | --------- | --------------- |
 | ~~GLD, OLS~~ | ~~166.0~~ | ~~8.9e-21~~ | ~~0.05~~  | ~~reject null~~ |
