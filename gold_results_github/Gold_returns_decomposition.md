@@ -228,7 +228,7 @@ Table 3: OLS coefficients for `GLD`, unmodified regressors. The errors are one H
 
 Table 4: OLS coefficients for `GLD`, standardized regressors. The errors are one HAC standard error.
 
-I conducted the Wald test on the data from the four subperiods. I find that the Wald statistic $`W=166.0`$ for`GLD`. The p-value (probability of observing a statistic at least 166 under a $`\chi^2_{30}`$ distribution) is $`8.9\times10^{-21}`$. I observe the same statistic and p-value when running the Wald test on standardized coefficients. Since the p-value is less than $`\alpha=0.05`$, I reject the null hypothesis that the coefficient vectors are constant across the financial subperiods I consider.
+I conducted the Wald test on the data from the four subperiods. I find that the Wald statistic $`W=166.0`$ for`GLD`. The p-value (probability of observing a statistic at least 166 under a $`\chi^2_{30}`$ distribution) is $`9.0\times10^{-21}`$. I observe the same statistic and p-value when running the Wald test on standardized coefficients. Since the p-value is less than $`\alpha=0.05`$, I reject the null hypothesis that the coefficient vectors are constant across the financial subperiods I consider.
 
 | | W | p-value | alpha | decision |
 | --- | --- | --- | --- | --- |
