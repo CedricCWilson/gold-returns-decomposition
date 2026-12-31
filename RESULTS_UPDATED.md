@@ -1,5 +1,8 @@
 **Change log**
 
+12/31/2026:
+1. Dec 31: I re-ran the Wald test rerun with the final notebook `Gold_residuals_project_clean_run_final.ipynb`. GLD p-value 8.9e-21 → 9.0e-21; IAU W 165.2 → 165.1. Conclusions unchanged.
+
 12/30/2026:
 1. I made a mistake when copying the GARCH(1,1) stitch-residuals by hand. The correct numbers are now in the results log (table generated directly from the fit objects).
 
